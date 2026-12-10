@@ -18,3 +18,10 @@ Taking attendance manually wastes a lot of lecture time and often leads to mista
 - Saves lecture time by making attendance faster and more accurate.
 - Reduces false attendance through changing QR codes and location verification.
 - Provides instant cloud-based reports that lecturers can check and verify during the lecture.
+
+- ## How It Works
+1. The lecturer displays the QR code.
+2. The student scans it with a mobile phone.
+3. The system checks the student's location.
+4. The attendance is saved in the cloud.
+5. The lecturer views the report and verifies it.
