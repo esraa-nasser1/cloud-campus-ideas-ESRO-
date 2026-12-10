@@ -1,7 +1,7 @@
 # Smart QR Attendance System
 
 ## Problem
-Taking attendance manually wastes a lot of lecture time and often leads to mistakes. Some students may also be marked present even though they did not attend the lecture.
+Taking attendance manually wastes a lot of lecture time and often leads to errors and inaccurate records. Some students may also be marked present even though they did not attend the lecture.
 
 ## Proposed Idea
 - Each lecturer displays a dynamic QR code that changes every 2-3 minutes.
@@ -15,6 +15,6 @@ Taking attendance manually wastes a lot of lecture time and often leads to mista
 - Academic administration staff
 
 ## Benefits
-- Saves lecture time by making attendance faster and more accurate.
+- Saves valuable lecture time by making attendance faster, easier and more accurate.
 - Reduces false attendance through changing QR codes and location verification.
 - Provides instant cloud-based reports that lecturers can check and verify during the lecture.
